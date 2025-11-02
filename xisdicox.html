@@ -1,0 +1,750 @@
+<!DOCTYPE html><html><head>
+      <title>xisdicox</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:////home/umekichi3hoshi/.vscode/extensions/shd101wyy.markdown-preview-enhanced-0.8.19/crossnote/dependencies/katex/katex.min.css">
+      
+      
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <!-- The content below will be included at the end of the <head> element. --><script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script></head><body for="html-export">
+    
+    
+      <div class="crossnote markdown-preview  ">
+      
+<h2>xisdicox言語<br>
+xisdicox language<br>
+造ii語<br>
+si.sðɨ.dɪ.kɔks</h2>
+<h1 id="基本情報">基本情報 </h1>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">項目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">名前</td>
+<td>xisdicox言語</td>
+</tr>
+<tr>
+<td style="text-align:center">和名</td>
+<td>造ii語\シスディコックス語</td>
+</tr>
+<tr>
+<td style="text-align:center">発音体系</td>
+<td>IPA[si.sðɨ.dɪ.kɔks]</td>
+</tr>
+<tr>
+<td style="text-align:center">文字</td>
+<td>ラテン・アルファベット<br>その他特殊記号</td>
+</tr>
+<tr>
+<td style="text-align:center">話者数</td>
+<td>不明</td>
+</tr>
+<tr>
+<td style="text-align:center">言語ファミリー</td>
+<td>人工言語</td>
+</tr>
+</tbody>
+</table>
+<h1 id="概要">概要 </h1>
+<p>xisdicox言語は2025/11/01から開発の始まった言語で、前進としてARSIH言語とjШμg(造i語)がある。特に造i語からの影響が強い。</p>
+<h1 id="基本音素">基本音素 </h1>
+<p>母音: a, e, i, o, u, y<br>
+子音: p, t, k, b, d, g, m, n, s, z, l, r<br>
+基本的に以上のものとなるが、これら以外の使用も許容される場合もある</p>
+<h1 id="基本文型">基本文型 </h1>
+<p>S+V(Be)<br>
+S+O(C)+V<br>
+S+BE+O(C)<br>
+S+O+C+V<br>
+S+BE+O+C<br>
+S+IO+DO+V<br>
+S+BE+IO+DO+V</p>
+<blockquote>
+<p>S:主語<br>
+V:述語動詞<br>
+BE:Be動詞<br>
+O:目的語<br>
+C:補語<br>
+IO:間接目的語<br>
+DO:直接目的語</p>
+</blockquote>
+<p>これらから離れた要素の配置については、疑問詞＞自制＞人称代名詞＞その他の順で文頭に置かれる。前置詞は目的語の前に置かれる。</p>
+<h1 id="人称代名詞とそれに対応するbe動詞">人称代名詞とそれに対応するBE動詞 </h1>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">人称</th>
+<th>主格</th>
+<th>所有格</th>
+<th>目的格</th>
+<th>再帰代名詞</th>
+<th>BE動詞</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1人称単数</td>
+<td>la</td>
+<td>lan</td>
+<td>lao</td>
+<td>laox</td>
+<td>ox</td>
+</tr>
+<tr>
+<td style="text-align:center">2人称単数</td>
+<td>mia</td>
+<td>mon</td>
+<td>mio</td>
+<td>mlix</td>
+<td>oix</td>
+</tr>
+<tr>
+<td style="text-align:center">3人称単数</td>
+<td>tos</td>
+<td>ton</td>
+<td>tor</td>
+<td>tox</td>
+<td>oix</td>
+</tr>
+<tr>
+<td style="text-align:center">1人称複数</td>
+<td>vola</td>
+<td>volan</td>
+<td>volao</td>
+<td>volaox</td>
+<td>ox</td>
+</tr>
+<tr>
+<td style="text-align:center">2人称複数</td>
+<td>vomia</td>
+<td>vomon</td>
+<td>vomio</td>
+<td>vomlix</td>
+<td>oix</td>
+</tr>
+<tr>
+<td style="text-align:center">3人称複数</td>
+<td>votos</td>
+<td>voton</td>
+<td>votor</td>
+<td>votox</td>
+<td>oix</td>
+</tr>
+</tbody>
+</table>
+<h1 id="疑問詞">疑問詞 </h1>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">疑問詞</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">ka</td>
+<td>何が</td>
+</tr>
+<tr>
+<td style="text-align:center">ke</td>
+<td>誰が</td>
+</tr>
+<tr>
+<td style="text-align:center">ku</td>
+<td>どこで</td>
+</tr>
+<tr>
+<td style="text-align:center">ki</td>
+<td>なぜ</td>
+</tr>
+<tr>
+<td style="text-align:center">ko</td>
+<td>いつ</td>
+</tr>
+<tr>
+<td style="text-align:center">kao</td>
+<td>どのように</td>
+</tr>
+<tr>
+<td style="text-align:center">kas</td>
+<td>いくつ</td>
+</tr>
+<tr>
+<td style="text-align:center">kex</td>
+<td>どれくらい</td>
+</tr>
+<tr>
+<td style="text-align:center">kum</td>
+<td>どちら</td>
+</tr>
+<tr>
+<td style="text-align:center">kir</td>
+<td>なにのために</td>
+</tr>
+<tr>
+<td style="text-align:center">kon</td>
+<td>いくつの</td>
+</tr>
+</tbody>
+</table>
+<p>ka,kum,kiは代名詞として、ke,ku,ko,kao,kas,kex,kir,konは副詞として使われる。</p>
+<h1 id="前置詞">前置詞 </h1>
+<table>
+<thead>
+<tr>
+<th>英訳</th>
+<th>和訳</th>
+<th>xisdicox</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>in</td>
+<td>の中で</td>
+<td>nam</td>
+</tr>
+<tr>
+<td>on</td>
+<td>の上で</td>
+<td>oim</td>
+</tr>
+<tr>
+<td>at</td>
+<td>のそばで</td>
+<td>saim</td>
+</tr>
+<tr>
+<td>to</td>
+<td>へ</td>
+<td>posm</td>
+</tr>
+<tr>
+<td>from</td>
+<td>から</td>
+<td>facm</td>
+</tr>
+<tr>
+<td>with</td>
+<td>と一緒に</td>
+<td>uiim</td>
+</tr>
+<tr>
+<td>about</td>
+<td>について</td>
+<td>weem</td>
+</tr>
+<tr>
+<td>for</td>
+<td>のために</td>
+<td>lat</td>
+</tr>
+</tbody>
+</table>
+<p>その他の要素として文頭に置かれる副詞的要素の順序は、場所、時間、様態の順とする。</p>
+<h1 id="挨拶">挨拶 </h1>
+<table>
+<thead>
+<tr>
+<th>英訳</th>
+<th>和訳</th>
+<th>xisdicox</th>
+<th>IPA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>hello</td>
+<td>こんにちは</td>
+<td>lamsox</td>
+<td>[ˈlæm.sɒks]</td>
+</tr>
+<tr>
+<td>goodbye</td>
+<td>さようなら</td>
+<td>gudbai</td>
+<td>[gʊdˈbaɪ]</td>
+</tr>
+<tr>
+<td>please</td>
+<td>お願いします</td>
+<td>pliz</td>
+<td>[pliːz]</td>
+</tr>
+<tr>
+<td>thank you</td>
+<td>ありがとう</td>
+<td>tenk yu</td>
+<td>[θæŋk juː]</td>
+</tr>
+<tr>
+<td>hi</td>
+<td>やぁ(カジュアルな挨拶)</td>
+<td>tea</td>
+<td>[tiː]</td>
+</tr>
+<tr>
+<td>good morning</td>
+<td>おはよう</td>
+<td>gud mossarina</td>
+<td>[gʊd <a href="http://xn--ms-ffb.sa">mɔs.sa</a>.'<a href="http://ri.na">ri.na</a>]</td>
+</tr>
+<tr>
+<td>good night</td>
+<td>おやすみ</td>
+<td>gud torok</td>
+<td>[gʊd 'to.rok]</td>
+</tr>
+</tbody>
+</table>
+<h1 id="接続詞">接続詞 </h1>
+<h2 id="等位接続詞">等位接続詞 </h2>
+<table>
+<thead>
+<tr>
+<th>英訳</th>
+<th>和訳</th>
+<th>xisdicox</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>and</td>
+<td>と</td>
+<td>eniun</td>
+</tr>
+<tr>
+<td>or</td>
+<td>または</td>
+<td>nox</td>
+</tr>
+<tr>
+<td>so</td>
+<td>だから</td>
+<td>so</td>
+</tr>
+<tr>
+<td>for</td>
+<td>のために</td>
+<td>favo</td>
+</tr>
+</tbody>
+</table>
+<h2 id="従属接続詞">従属接続詞 </h2>
+<table>
+<thead>
+<tr>
+<th>英訳</th>
+<th>和訳</th>
+<th>xisdicox</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>but</td>
+<td>しかし</td>
+<td>kux</td>
+</tr>
+<tr>
+<td>because</td>
+<td>なぜなら</td>
+<td>ktula</td>
+</tr>
+<tr>
+<td>if</td>
+<td>もし</td>
+<td>iol</td>
+</tr>
+<tr>
+<td>although</td>
+<td>にもかかわらず</td>
+<td>amuso</td>
+</tr>
+</tbody>
+</table>
+<h1 id="自制">自制 </h1>
+<p>以下の要素を文頭に置く事でxisdicox語は時制を実現している。これは疑問詞の次に優先される。</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">自制</th>
+<th>xisdicox</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">過去</td>
+<td>padolu</td>
+</tr>
+<tr>
+<td style="text-align:center">未来</td>
+<td>palu</td>
+</tr>
+<tr>
+<td style="text-align:center">完了</td>
+<td>ous</td>
+</tr>
+<tr>
+<td style="text-align:center">現在進行</td>
+<td>lanra</td>
+</tr>
+<tr>
+<td style="text-align:center">受動</td>
+<td>podui</td>
+</tr>
+<tr>
+<td style="text-align:center">過去完了</td>
+<td>padoulous</td>
+</tr>
+</tbody>
+</table>
+<h1 id="例文">例文 </h1>
+<table>
+<thead>
+<tr>
+<th>日本語</th>
+<th>xisdicox</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>あなたは良い</td>
+<td>mia oix rana.</td>
+</tr>
+<tr>
+<td>私達は食べている</td>
+<td>lanra vola gima.</td>
+</tr>
+<tr>
+<td>私達は大きな都市にいる</td>
+<td>vola oix kile duki.</td>
+</tr>
+</tbody>
+</table>
+<h1 id="これら以外の単語">これら以外の単語 </h1>
+<h2 id="単語租借ルール">単語租借ルール </h2>
+<p>存在しない単語は 「言語名-該当言語単語」で置換して使用できる。例（例えとして、家という単語がxisdocoxになかった場合）「english-house」として表記することで可能となる。繰り返し使う場合はその言語の頭2文字を使用する「en-house」など。<br>
+優先順位として、話者数の多い言語の方を基本的に優先するが、文脈によっては、この優先順位は無視される。また、外国語固有名詞や、「その国の言葉としての〜」をH記したいときにもこの表記は使用できる。</p>
+<h2 id="単語一覧">単語一覧 </h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">xisdicox</th>
+<th style="text-align:center">IPA</th>
+<th style="text-align:center">日本語</th>
+<th style="text-align:center">英語</th>
+<th style="text-align:center">品詞（推測）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><strong>gola</strong></td>
+<td style="text-align:center">['<a href="http://xn--g-10a.la">gɔ.la</a>]</td>
+<td style="text-align:center">家、建物</td>
+<td style="text-align:center">house, building</td>
+<td style="text-align:center">名詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>miza</strong></td>
+<td style="text-align:center">['<a href="http://xn--m-b2a.za">mɪ.za</a>]</td>
+<td style="text-align:center">水</td>
+<td style="text-align:center">water</td>
+<td style="text-align:center">名詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>pata</strong></td>
+<td style="text-align:center">['pa.ta]</td>
+<td style="text-align:center">道、道筋</td>
+<td style="text-align:center">path, road</td>
+<td style="text-align:center">名詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>leno</strong></td>
+<td style="text-align:center">['<a href="http://le.no">le.no</a>]</td>
+<td style="text-align:center">本、書類</td>
+<td style="text-align:center">book, document</td>
+<td style="text-align:center">名詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>kizo</strong></td>
+<td style="text-align:center">['kɪ.zo]</td>
+<td style="text-align:center">思考、考え</td>
+<td style="text-align:center">thought, idea</td>
+<td style="text-align:center">名詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>duki</strong></td>
+<td style="text-align:center">['du.kɪ]</td>
+<td style="text-align:center">都市、街</td>
+<td style="text-align:center">city, town</td>
+<td style="text-align:center">名詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>salu</strong></td>
+<td style="text-align:center">['<a href="http://sa.lu">sa.lu</a>]</td>
+<td style="text-align:center">太陽</td>
+<td style="text-align:center">sun</td>
+<td style="text-align:center">名詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>tizu</strong></td>
+<td style="text-align:center">['tɪ.zu]</td>
+<td style="text-align:center">道具、器具</td>
+<td style="text-align:center">tool, instrument</td>
+<td style="text-align:center">名詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>ris</strong></td>
+<td style="text-align:center">[rɪs]</td>
+<td style="text-align:center">時間</td>
+<td style="text-align:center">time</td>
+<td style="text-align:center">名詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>dan</strong></td>
+<td style="text-align:center">[dan]</td>
+<td style="text-align:center">世界、大地</td>
+<td style="text-align:center">world, earth</td>
+<td style="text-align:center">名詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>kala</strong></td>
+<td style="text-align:center">['<a href="http://ka.la">ka.la</a>]</td>
+<td style="text-align:center">行く</td>
+<td style="text-align:center">to go</td>
+<td style="text-align:center">動詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>lisa</strong></td>
+<td style="text-align:center">['<a href="http://xn--l-b2a.sa">lɪ.sa</a>]</td>
+<td style="text-align:center">来る</td>
+<td style="text-align:center">to come</td>
+<td style="text-align:center">動詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>bato</strong></td>
+<td style="text-align:center">['<a href="http://ba.to">ba.to</a>]</td>
+<td style="text-align:center">見る、観察する</td>
+<td style="text-align:center">to see, to watch</td>
+<td style="text-align:center">動詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>tizu</strong></td>
+<td style="text-align:center">['tɪ.zu]</td>
+<td style="text-align:center">する、行う</td>
+<td style="text-align:center">to do, to perform</td>
+<td style="text-align:center">動詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>gima</strong></td>
+<td style="text-align:center">['<a href="http://xn--g-b2a.ma">gɪ.ma</a>]</td>
+<td style="text-align:center">食べる</td>
+<td style="text-align:center">to eat</td>
+<td style="text-align:center">動詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>pora</strong></td>
+<td style="text-align:center">['pɔ.ra]</td>
+<td style="text-align:center">与える、渡す</td>
+<td style="text-align:center">to give, to hand</td>
+<td style="text-align:center">動詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>myra</strong></td>
+<td style="text-align:center">['mɨ.ra]</td>
+<td style="text-align:center">知る、理解する</td>
+<td style="text-align:center">to know, to understand</td>
+<td style="text-align:center">動詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>zepla</strong></td>
+<td style="text-align:center">['ze.pla]</td>
+<td style="text-align:center">話す、言う</td>
+<td style="text-align:center">to speak, to say</td>
+<td style="text-align:center">動詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>syd</strong></td>
+<td style="text-align:center">[sɨd]</td>
+<td style="text-align:center">存在する</td>
+<td style="text-align:center">to exist</td>
+<td style="text-align:center">動詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>noks</strong></td>
+<td style="text-align:center">[nɔks]</td>
+<td style="text-align:center">欲する</td>
+<td style="text-align:center">to want</td>
+<td style="text-align:center">動詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>kile</strong></td>
+<td style="text-align:center">['kɪ.le]</td>
+<td style="text-align:center">大きい</td>
+<td style="text-align:center">big, large</td>
+<td style="text-align:center">形容詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>diza</strong></td>
+<td style="text-align:center">['<a href="http://xn--d-b2a.za">dɪ.za</a>]</td>
+<td style="text-align:center">小さい</td>
+<td style="text-align:center">small, little</td>
+<td style="text-align:center">形容詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>rana</strong></td>
+<td style="text-align:center">['<a href="http://ra.na">ra.na</a>]</td>
+<td style="text-align:center">良い、正しい</td>
+<td style="text-align:center">good, right</td>
+<td style="text-align:center">形容詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>byka</strong></td>
+<td style="text-align:center">['bɨ.ka]</td>
+<td style="text-align:center">悪い</td>
+<td style="text-align:center">bad, wrong</td>
+<td style="text-align:center">形容詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>sera</strong></td>
+<td style="text-align:center">['se.ra]</td>
+<td style="text-align:center">速い</td>
+<td style="text-align:center">fast, quick</td>
+<td style="text-align:center">形容詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>lody</strong></td>
+<td style="text-align:center">['lɔ.dɨ]</td>
+<td style="text-align:center">遅い</td>
+<td style="text-align:center">slow</td>
+<td style="text-align:center">形容詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>zyt</strong></td>
+<td style="text-align:center">[zɨt]</td>
+<td style="text-align:center">新しい</td>
+<td style="text-align:center">new</td>
+<td style="text-align:center">形容詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>pold</strong></td>
+<td style="text-align:center">[pɔld]</td>
+<td style="text-align:center">古い</td>
+<td style="text-align:center">old (thing)</td>
+<td style="text-align:center">形容詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>glim</strong></td>
+<td style="text-align:center">[glɪm]</td>
+<td style="text-align:center">明るい</td>
+<td style="text-align:center">bright, clear</td>
+<td style="text-align:center">形容詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>dor</strong></td>
+<td style="text-align:center">[dɔr]</td>
+<td style="text-align:center">遠い</td>
+<td style="text-align:center">far</td>
+<td style="text-align:center">形容詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>ryna</strong></td>
+<td style="text-align:center">['<a href="http://xn--r-61a.na">rɨ.na</a>]</td>
+<td style="text-align:center">すぐに</td>
+<td style="text-align:center">soon, immediately</td>
+<td style="text-align:center">副詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>ybla</strong></td>
+<td style="text-align:center">['ɨ.bla]</td>
+<td style="text-align:center">常に</td>
+<td style="text-align:center">always</td>
+<td style="text-align:center">副詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>koza</strong></td>
+<td style="text-align:center">['<a href="http://xn--k-10a.za">kɔ.za</a>]</td>
+<td style="text-align:center">おそらく</td>
+<td style="text-align:center">perhaps, maybe</td>
+<td style="text-align:center">副詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>zis</strong></td>
+<td style="text-align:center">[zɪs]</td>
+<td style="text-align:center">はい</td>
+<td style="text-align:center">yes</td>
+<td style="text-align:center">間投詞/副詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>nol</strong></td>
+<td style="text-align:center">[nɔl]</td>
+<td style="text-align:center">いいえ</td>
+<td style="text-align:center">no</td>
+<td style="text-align:center">間投詞/副詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>mossarina</strong></td>
+<td style="text-align:center">[<a href="http://xn--ms-ffb.sa">mɔs.sa</a>.'<a href="http://ri.na">ri.na</a>]</td>
+<td style="text-align:center">朝</td>
+<td style="text-align:center">morning</td>
+<td style="text-align:center">名詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>torok</strong></td>
+<td style="text-align:center">['to.rok]</td>
+<td style="text-align:center">夜</td>
+<td style="text-align:center">night</td>
+<td style="text-align:center">名詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>gud</strong></td>
+<td style="text-align:center">[gʊd]</td>
+<td style="text-align:center">良い</td>
+<td style="text-align:center">good</td>
+<td style="text-align:center">形容詞</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>bai</strong></td>
+<td style="text-align:center">[baɪ]</td>
+<td style="text-align:center">別れ</td>
+<td style="text-align:center">parting</td>
+<td style="text-align:center"></td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>pliz</strong></td>
+<td style="text-align:center">[plɪz]</td>
+<td style="text-align:center">お願い</td>
+<td style="text-align:center">request</td>
+<td style="text-align:center"></td>
+</tr>
+</tbody>
+</table>
+
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+  
+    </body></html>
